@@ -13,3 +13,5 @@ python flower.py --preview
 
 Full video:
 python flower.py
+[Watch the animation](lily_3d_botanical_animation.mp4)
+
